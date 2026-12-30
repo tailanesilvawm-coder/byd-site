@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>BYD Core (BYD) — Criptomoeda Descentralizada</title>
+<style>
+body{margin:0;font-family:system-ui,-apple-system,sans-serif;background:#0b0f19;color:#e2e8f0;line-height:1.6}
+.hero{text-align:center;padding:60px 20px;background:linear-gradient(180deg,#111827,#0b0f19);border-bottom:1px solid #1e293b}
+h1{font-size:2.4rem;color:#38bdf8;margin:0 0 10px}
+.sub{color:#94a3b8;max-width:600px;margin:0 auto 25px;font-size:1.1rem}
+.btn{display:inline-block;padding:12px 24px;margin:6px;border-radius:8px;text-decoration:none;font-weight:bold;background:#0284c7;color:#fff}
+.btn-out{background:transparent;border:1px solid #38bdf8;color:#38bdf8}
+.container{max-width:900px;margin:0 auto;padding:30px 20px}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:15px;margin:25px 0}
+.card{background:#111827;border:1px solid #1e293b;padding:20px;border-radius:10px}
+.card h3{margin:0 0 8px;color:#38bdf8;font-size:0.95rem}
+.card p{margin:0;font-size:1.25rem;font-weight:bold}
+pre{background:#020617;border:1px solid #1e293b;padding:15px;border-radius:8px;overflow-x:auto;color:#38bdf8;font-size:0.9rem}
+footer{text-align:center;padding:30px;color:#64748b;font-size:0.9rem;border-top:1px solid #1e293b;margin-top:40px}
+</style>
+</head>
+<body>
+<div class="hero">
+<h1>BYD Core (BYD)</h1>
+<p class="sub">Criptomoeda descentralizada, ponto a ponto (P2P) e de código aberto com mineração Proof-of-Work acessível.</p>
+<a class="btn" href="https://github.com/tailanesilvawm-coder/BYD/BYD/releases/tag/v1.0.0">Baixar Executáveis (v1.0.0)</a>
+<a class="btn btn-out" href="https://github.com/tailanesilvawm-coder/BYD/BYD/blob/main/WHITE_PAPER.md">White Paper (PT)</a>
+<a class="btn btn-out" href="https://github.com/tailanesilvawm-coder/BYD/BYD/blob/main/WHITE_PAPER_EN.md">White Paper (EN)</a>
+</div>
+<div class="container">
+<h2>Especificações da Rede (Tokenomics)</h2>
+<div class="grid">
+<div class="card"><h3>Suprimento Máximo</h3><p>60.000.000 BYD</p></div>
+<div class="card"><h3>Recompensa por Bloco</h3><p>120 BYD</p></div>
+<div class="card"><h3>Algoritmo</h3><p>SHA-256 (PoW)</p></div>
+<div class="card"><h3>Prefixo / Porta P2P</h3><p>byd1... / 19555</p></div>
+</div>
+<h2>Como Conectar e Minerar</h2>
+<p>1. Baixe e compile o código-fonte oficial (ou baixe os binários prontos na aba Releases):</p>
+<pre>git clone https://github.com/tailanesilvawm-coder/BYD/BYD.git
+cd BYD
+cmake -B build && cmake --build build -j$(nproc)</pre>
+<p>2. Conecte-se ao nó semente ativo da rede BYD:</p>
+<pre>./build/bin/bitcoind -daemon -addnode=substrate-legally.tun.ply.gg:25565</pre>
+<p>3. Crie sua carteira e inicie a mineração de blocos:</p>
+<pre>./build/bin/bitcoin-cli createwallet "minerador"
+./build/bin/bitcoin-cli -rpcwallet=minerador -generate 1</pre>
+</div>
+<footer>BYD Core Open Source Project &bull; Código auditável sob licença MIT</footer>
+</body>
+</html>
