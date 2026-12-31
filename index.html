@@ -38,14 +38,14 @@ footer{text-align:center;padding:30px;color:#64748b;font-size:0.9rem;border-top:
 </div>
 <h2>Como Conectar e Minerar</h2>
 <p>1. Baixe e compile o código-fonte oficial (ou baixe os binários prontos na aba Releases):</p>
-<pre>git clone https://github.com/tailanesilvawm-coder/BYD/BYD.git
+<pre>git clone https://github.com/tailanesilvawm-coder/BYD.git
 cd BYD
 cmake -B build && cmake --build build -j$(nproc)</pre>
 <p>2. Conecte-se ao nó semente ativo da rede BYD:</p>
 <pre>./build/bin/bitcoind -daemon -addnode=substrate-legally.tun.ply.gg:25565</pre>
 <p>3. Crie sua carteira e inicie a mineração de blocos:</p>
 <pre>./build/bin/bitcoin-cli createwallet "minerador"
-./build/bin/bitcoin-cli -rpcwallet=minerador -generate 1</pre>
+ADDR=$(./build/bin/bitcoin-cli -rpcwallet=minerador getnewaddress) && while true; do ./build/bin/bitcoin-cli -rpcwallet=minerador generatetoaddress 1 $ADDR 500000000; done</pre>
 </div>
 <footer>BYD Core Open Source Project &bull; Código auditável sob licença MIT</footer>
 </body>
